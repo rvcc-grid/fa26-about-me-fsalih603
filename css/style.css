@@ -39,10 +39,10 @@ header {
 
 /*Bio Section*/
 
-#bio{
+#bio {
     text-align: center;
-    text-decoration: italic;
-
+    font-style: italic;
+}
 
 /*Hobbies*/
 
@@ -51,8 +51,7 @@ section#hobbies {
     flex-direction: column;
     align-items: center;
 }
- 
-}
+
 .hobbies {
   max-width: 500px;
   margin: 30px auto;
@@ -184,4 +183,27 @@ figcaption {
 
 figure {
     display: block;
+}
+
+#video {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+#myVideo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 5px solid #BBFF22;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 8px 8px 0 #145AAB;
+}
+
+#video figcaption {
+  margin: 0.5rem 0 0;
+  font-style: italic;
 }

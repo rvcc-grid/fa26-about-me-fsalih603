@@ -90,6 +90,7 @@ such that no text wraps
     .navbar-links ul {
         display: flex;
         gap: 20px;
+        justify-content: space-between;
     }
 
     .navbar-links li {

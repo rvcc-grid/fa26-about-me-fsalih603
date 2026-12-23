@@ -207,3 +207,103 @@ figure {
   margin: 0.5rem 0 0;
   font-style: italic;
 }
+
+
+/* Contact Form */
+
+#contact {
+    margin: 40px auto;
+    padding: 20px;
+}
+
+#contact h2 {
+    margin-bottom: 20px;
+}
+
+#contact fieldset {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #9232FF;
+    color: #BBFF22;
+    border: 5px solid #145AAB;
+    border-radius: 12px;
+}
+
+#contact legend {
+    background-color: #FF9800;
+    color: #145AAB;
+    padding: 8px 15px;
+    border: 3px solid #145AAB;
+}
+
+#contact p {
+    margin-bottom: 15px;
+}
+
+#contact label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+#contact input:not([type="radio"]),
+#contact select,
+#contact textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 3px solid #145AAB;
+    border-radius: 6px;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 14px;
+}
+
+#contact textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact ul {
+    list-style: none;
+    padding: 0;
+}
+
+#contact ul li {
+    margin: 10px 0;
+}
+
+#contact ul label {
+    display: inline;
+}
+
+#contact button {
+    background-color: #FF9800;
+    color: #145AAB;
+    border: 3px solid #BBFF22;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-family: 'Roboto Mono', monospace;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background-color: #BBFF22;
+    color: #145AAB;
+}
+
+/* Larger Screens */
+
+@media screen and (min-width: 60em) {
+    #contact fieldset {
+        max-width: 750px;
+        padding: 30px;
+    }
+
+    #contact input:not([type="radio"]),
+    #contact select,
+    #contact textarea {
+        font-size: 16px;
+    }
+}

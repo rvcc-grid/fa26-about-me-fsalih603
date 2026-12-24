@@ -351,7 +351,6 @@ figure {
 }
 
 /* Block code example */
-/* Blog Code Example */
 
 #lit .code-example {
     max-width: 600px;
@@ -386,4 +385,47 @@ figure {
 
 #lit .code-example .code-title:first-letter {
     all: unset;
+}
+
+/* Hide checkbox */
+#menu-toggle {
+    display: none;
+}
+
+/* Hamburger icon */
+.hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #BBFF22;
+}
+
+/* Mobile Nav */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .navbar-links {
+        display: none;
+        width: 100%;
+    }
+
+    #menu-toggle:checked ~ .navbar-links {
+        display: block;
+    }
+
+    .navbar-links ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar-links li {
+        margin: 10px 0;
+    }
 }

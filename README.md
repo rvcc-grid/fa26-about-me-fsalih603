@@ -33,6 +33,8 @@ The main colors used throughout my website include:
 - Lime Green: #BBFF22 - RGB (187, 255, 34)
 - Purple: #9232FF - RGB (146, 50, 255)
 
+## NAV BAR
+I created the navigation bar in order to help users move efficiently between the sections on my website. It contains my Bio, Gallery, and a Conact section. This helps make my website easier to navigate and give users a better experience. 
 
 ## SOURCES
 

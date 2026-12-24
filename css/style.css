@@ -32,8 +32,11 @@ header {
 
 
 #hero img {
-    width: 150px;
-    height: 150px;
+   width: 180px;
+    height: 235px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
 }
 
 
@@ -100,12 +103,19 @@ section#hobbies {
 #gallery {
     border: 5px solid #145AAB;
     margin: 40px auto;
-    margin-bottom: 40px auto;
+    margin-bottom: 40px;
     padding: 20px;
 }
 
 #gallery img {
     max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+#gallery img:hover {
+    transform: scale(1.04);
 }
 
 #gallery figure {

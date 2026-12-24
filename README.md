@@ -1,6 +1,10 @@
 # README
 
-About Me Project
+<p align="center">
+  <img src="Adding HTML, Images, Text/img/fs-logo.svg" alt="FS Personal Logo" width="150">
+</p>
+
+## About Me Project
 
 Created and designed by: Fatimah Salih
 
@@ -15,24 +19,30 @@ I also learned the importance of CSS and how it is used to customize the appeara
 
 I also added a contact form using Web3Forms so that visitors can submit their information and reach out. Adding a navigation bar was another highlight during development, along with learning about CSS Flexbox and hover effects. These skills have taught me to consider user experience and how to develop a website that is easy to navigate while taking different device sizes into account.
 
-COLOR SCHEME
+## COLOR SCHEME
 
 When choosing the colors for my website, I originally used more mute or cool tones. What I settled on was a combination of pink, blue, lavender, and plum. I decided to do the opposite of what I originally planned to not only give myself a slight challenge, but also wanted to try something different as well as make sure there was a proper contrast between the colors. I used blue and pink as the main colors throughout the website and added lavender and plum for some small details and the navigation bar. 
 
 The main colors used throughout my website include:
 
-Pink: #FF5FA5 - RGB (255, 95, 165)
-Blue: #145AAB - RGB (20, 90, 171)
-Lavender: #E6D9F2 - RGB (230, 217, 242)
-Plum: #59366E - RGB (89, 54, 110)
-Orange: #FF9800 - RGB (255, 152, 0)
+- Pink: #FF5FA5 - RGB (255, 95, 165)
+- Blue: #145AAB - RGB (20, 90, 171)
+- Lavender: #E6D9F2 - RGB (230, 217, 242)
+- Plum: #59366E - RGB (89, 54, 110)
+- Orange: #FF9800 - RGB (255, 152, 0)
+- Lime Green: #BBFF22 - RGB (187, 255, 34)
+- Purple: #9232FF - RGB (146, 50, 255)
 
 
-SOURCES
+## SOURCES
 
 Web3Forms: Used to process contact form submissions. https://web3forms.com
 
 Google Fonts: Used for website typography https://fonts.google.com
 
 YouTube: Used as a source for embedded video content. https://www.youtube.com
+
+ ## License
+
+© 2026 Fatimah Salih. All rights reserved.
 

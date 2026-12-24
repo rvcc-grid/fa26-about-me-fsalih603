@@ -11,16 +11,24 @@
 
 <link href="css/style.css" rel="stylesheet">
 <link href="css/nav.css" rel="stylesheet">
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="Adding HTML, Images, Text/img/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="Adding HTML, Images, Text/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="Adding HTML, Images, Text/img/favicon-16x16.png">
+<link rel="apple-touch-icon" href="Adding HTML, Images, Text/img/apple-touch-icon.png">
+<link rel="manifest" href="Adding HTML, Images, Text/img/site.webmanifest">
 </head>
 <body>
     
     <!--the body element contains the main content of the webpage-->
 
      <header>
+        <!-- Navigation section: contains the website logo and links to different sections of the page -->
     <nav class="navbar">
 
         <div class="logo">
-            <img src="Adding HTML, Images, Text/img/bob.svg" alt="Blue oragami logo">
+            <img src="Adding HTML, Images, Text/img/fs-logo.svg" alt="FS personal logo">
             <h1>Web Dev I</h1>
         </div>
 
@@ -41,7 +49,7 @@
 
         <section id="hero">
             <!--hero section: shows profile image, name, & location-->
-            <img src="Adding HTML, Images, Text/img/avataaars.png" alt="My avatar picture">
+            <img src="Adding HTML, Images, Text/img/fatimah.jpg" alt="Photo of Fatimah">
             <div>
                 <p>Fatimah Salih</p>
                 <p>Princeton, New Jersey </p>
@@ -49,39 +57,43 @@
             <!--end of hero section-->
         </section>
 
-        <section id="bio">
-            <!--about section: contains a brief bio or description-->
+       <section id="bio">
+    <!-- Biography section: introduces me and my interests -->
 
-            <h2>Biography</h2>
+    <h2>Biography</h2>
 
-            <div>
+    <div>
+        <p>One of my main goals is to pursue a career in web development, particularly in front-end development. I enjoy learning how websites are built and exploring the different ways HTML and CSS can be used to create and design webpages. As I continue taking courses and practicing my skills, I hope to become more confident in my abilities and eventually turn this interest into a career. I am especially interested in the creative side of web development and how a good design can make a website enjoyable and easy to use.</p>
 
-                <p>I want to be a web developer or work in front-end development.</p>
-                <p>I enjoy doing work at libraries or cafes while listening to music or watching podcasts.</p>
-                <p> Other hobbies I enjoy in my free time include going for hikes, going to the gym,
-                    listening to music, and baking all and any kind of desserts.</p>
+        <p>I enjoy spending time at libraries and cafes, especially when I have schoolwork or other projects to work on. I usually like having music playing in the background or listening to podcasts while I work. I find that having a comfortable environment helps me focus and makes getting things done more enjoyable. I also like changing my surroundings when I need a little motivation or inspiration.</p>
 
-            </div>
-        </section>
+        <p>When I am not busy with school or work, I like keeping myself occupied with different activities. I enjoy going on hikes, working out at the gym, listening to music, and baking desserts. Baking is something I especially enjoy because I like trying different recipes and experimenting with new ideas. I enjoy the process of learning what works, making adjustments, and improving my recipes over time.</p>
 
-        <section id="hobbies">
+        <p>I also love spending time with my dogs, whether we are going for walks or just relaxing at home. In my free time, I enjoy playing Animal Crossing, exploring new places, and discovering music. I think having a balance between responsibilities and hobbies is important. These activities give me a chance to relax, be creative, and spend time doing things that make me happy.</p>
+    </div>
+</section>
 
-            <h2>Hobbies</h2>
+<section id="hobbies">
+    <!-- Hobbies section: highlights some of my favorite activities -->
 
-            <div>
-                <p>Some of my hobbies include:</p>
-                <ul>
-                    <li>Going for hikes</li>
-                    <li>Going to the gym</li>
-                    <li>Listening to music</li>
-                    <li>Baking all and any kind of desserts</li>
-                    <li>Hanging out with my dogs</li>
-                    <li>Going for long walks</li>
-                    <li>Playing Animal Crossing</li>
-                </ul>
-            </div>
-        </section>
+    <h2>Hobbies</h2>
+
+    <div class="hobbies">
+        <p>Some of my favorite hobbies and activities include:</p>
+
+        <ul>
+            <li>Going for hikes and exploring different trails</li>
+            <li>Going to the gym and staying active</li>
+            <li>Listening to music and discovering new songs</li>
+            <li>Baking different desserts and experimenting with recipes</li>
+            <li>Spending time and playing with my dogs</li>
+            <li>Going for long walks</li>
+            <li>Playing Animal Crossing in my free time</li>
+        </ul>
+    </div>
+</section>
         
+<!-- Photo Gallery section: displays personal photos with captions describing each image -->
         <section id="gallery">
 
             <h2>Photo Gallery</h2>
@@ -155,6 +167,7 @@
 
 <section id="contact">
 
+    <!-- Contact Form section: allows visitors to enter their information and send a message using Web3Forms -->
     <h2>Contact Me</h2>
 
     <form method="post" action="https://api.web3forms.com/submit">
@@ -220,9 +233,14 @@
 
     </main>
 
-    <footer>
-       © 2026 Fatimah Salih
-    </footer>    
+<footer>
+    <p>© 2026 Fatimah Salih</p>
+    <p>
+        <a href="https://github.com/rvcc-grid/fa26-about-me-fsalih603" target="_blank" rel="noopener">
+            View My GitHub Repository
+        </a>
+    </p>
+</footer>   
 
     <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>

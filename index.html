@@ -136,31 +136,186 @@
         </section>
         <article id="lit">
 
-        <h2>An Excerpt from Frankenstein - Mary Shelley</h2>
-
         <div>
-        <p>The moon had disappeared from the night, and again, with a lessened form, showed itself, while I still remained in the forest. My sensations had by this time become distinct, and my mind received every day additional ideas. My eyes became accustomed to the light and to perceive objects in their right forms; I distinguished the insect from the herb, and by degrees, one herb from another.</p>
+    <h2>How CSS Image Hover Effects Make a Website More Interesting</h2>
 
-        <p>It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out.</p>
+    <p>
+        When I think about web design, I usually think about colors, fonts,
+        pictures, and how everything looks together. But something I didn't
+        really think about before was how small interactions can make a
+        website more interesting. One example of this is image hover effects.
+        These are effects that happen when someone moves their mouse over an
+        image. The image might get bigger, change colors, become brighter, or
+        have a shadow added to it. It is a pretty simple feature, but it can
+        make a website feel less plain and more interactive.
+    </p>
 
-        <p>I passed the summer thus engaged in my laboratory. The leaves of that year had withered before my work drew near to a close, and now every day showed me more plainly how well I had succeeded. But my enthusiasm was checked by my anxiety, and I appeared rather like one doomed by slavery to toil in the mines, or any other unwholesome trade than an artist occupied by his favourite employment.</p>
+    <h3>What Are Image Hover Effects?</h3>
 
-        <p>The summer months passed while I was thus engaged, heart and soul, in one pursuit. It was a most beautiful season; never did the fields bestow a more plentiful harvest or the vines yield a more luxuriant vintage, but my eyes were insensible to the charms of nature. And the same feelings which made me neglect the scenes around me caused me also to forget those friends who were so many miles absent.</p>
+    <p>
+        Image hover effects are made using CSS. They allow you to change how
+        an image looks when a visitor moves their mouse over it. This is done
+        using something called the :hover pseudo-class. Basically, CSS checks
+        when the mouse is over an element and applies different styling to it.
+        Once the mouse moves away, the image goes back to how it looked before.
+        You have probably seen this on websites without even realizing it.
+        For example, some websites make their pictures zoom in when you hover
+        over them, while others change the brightness or add a border.
+    </p>
 
-        <p>We passed a few sad hours until eleven o'clock, when the trial was to commence. My father and the rest of the family being obliged to attend as witnesses, I accompanied them to the court. During the whole of this wretched mockery of justice I suffered living torture. It was to be decided whether the result of my curiosity and lawless devices would cause the death of two of my fellow beings.</p>
+    <p>
+        There are different ways to create these effects depending on what
+        you want the image to do. Some designers and developers like to keep things simple
+        with a small zoom effect, while others use filters or shadows to make
+        the image stand out more. I think the important thing is not to go
+        overboard because too many effects can make a website look distracting.
+    </p>
 
-        <p>It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety that almost amounted to agony, I collected the instruments of life around me, that I might infuse a spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the rain pattered dismally against the panes, and my candle was nearly burnt out.</p>
+    <h3>How Do They Work?</h3>
 
-        <p>We passed a few sad hours until eleven o'clock, when the trial was to commence. My father and the rest of the family being obliged to attend as witnesses, I accompanied them to the court. During the whole of this wretched mockery of justice I suffered living torture. It was to be decided whether the result of my curiosity and lawless devices would cause the death of two of my fellow beings.</p>
+    <p>
+        Two CSS properties that are useful for creating hover effects are
+        transition and transform. The transition property controls how
+        smoothly an element changes from one style to another. Without it,
+        an image might suddenly become bigger as soon as someone hovers over
+        it. Adding a transition makes the change happen more gradually.
+        This makes the effect feel smoother.
 
-        <p>The summer months passed while I was thus engaged, heart and soul, in one pursuit. It was a most beautiful season; never did the fields bestow a more plentiful harvest or the vines yield a more luxuriant vintage, but my eyes were insensible to the charms of nature. And the same feelings which made me neglect the scenes around me caused me also to forget those friends who were so many miles absent.</p>
+    </p>
 
-        <p>I passed the summer thus engaged in my laboratory. The leaves of that year had withered before my work drew near to a close, and now every day showed me more plainly how well I had succeeded. But my enthusiasm was checked by my anxiety, and I appeared rather like one doomed by slavery to toil in the mines, or any other unwholesome trade than an artist occupied by his favourite employment.</p>
+    <p>
+        The transform property lets you change an element's appearance.
+        One function you can use with it is scale(). This makes something
+        bigger or smaller. For example, transform: scale(1.04) makes an
+        image slightly larger than its original size. When you combine
+        this with transition, the image grows smoothly instead of jumping
+        into a different size. You can also use transform to rotate or
+        move elements around.
+    </p>
 
-        <p>The moon had disappeared from the night, and again, with a lessened form, showed itself, while I still remained in the forest. My sensations had by this time become distinct, and my mind received every day additional ideas. My eyes became accustomed to the light and to perceive objects in their right forms; I distinguished the insect from the herb, and by degrees, one herb from another.</p>
-            
+    <h3>My Own Example</h3>
 
-        </div>
+    <p>
+        I decided to use an image hover effect in the photo gallery on my
+        About Me website. I wanted the pictures to have a little movement
+        when someone interacts with them, but I didn't want anything too
+        distracting. I used a small zoom effect so the pictures get slightly
+        bigger when the mouse moves over them. This is a good example of
+        how you can use just a few lines of CSS to make something look
+        more interactive.
+    </p>
+
+    <div class="hover-demo">
+    <img src="Adding HTML, Images, Text/img/Dog-640w.jpg"
+         alt="My dog Lomi">
+
+    <p>Hover over the picture to see the zoom effect!</p>
+    </div>
+
+    <h3>The CSS Behind the Effect</h3>
+
+    <p>
+        Here is the CSS I used to create the effect. The first part controls
+        how the pictures normally look. The transition makes the change
+        smoother, and the :hover rule makes the image grow when someone
+        moves their mouse over it.
+    </p>
+
+<div class="code-example">
+    <p class="code-title">The CSS I Used</p>
+    <pre><code>
+.hover-demo img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.hover-demo img:hover {
+    transform: scale(1.04);
+}
+    </code></pre>
+</div>
+
+    <h3>Why Would Someone Use These Effects?</h3>
+
+    <p>
+        There are a lot of reasons why someone might use image hover effects
+        on a website. One reason is that they help visitors notice certain
+        things. For example, an online shopping website might make a product
+        picture zoom in when someone hovers over it. This gives the customer
+        a closer look at the product. Photo galleries can also use hover
+        effects to make pictures feel more interactive. Even changing the
+        brightness of an image can make a difference.
+    </p>
+
+    <p>
+        Another reason is that hover effects give visitors feedback. When
+        something changes after you move your mouse over it, you know that
+        the website is responding to you. It is a small detail, but it can
+        make browsing feel more enjoyable. There are also other CSS effects
+        you can try, like grayscale, blur, brightness, and different shadows.
+        These can all be used to create different looks without having to
+        write JavaScript.
+    </p>
+
+    <h3>Things to Keep in Mind</h3>
+
+    <p>
+        Even though hover effects are fun to use, there are a few things
+        to remember. Too much movement can become annoying, especially if
+        every picture and button on a page is constantly changing. It is
+        better to keep the effects simple and make sure they match the rest
+        of the website. Another thing to remember is that not everyone uses
+        a mouse. People might be visiting a website on their phone or using
+        a keyboard, so important information should not only appear when
+        someone hovers over something.
+    </p>
+
+    <p>
+        Accessibility is also important when adding animations and movement.
+        Some visitors prefer websites with less motion, so designers should
+        consider options like the prefers-reduced-motion media feature in
+        CSS. This allows a website to respect a visitor's device settings.
+        I learned that making a website look good is important, but making
+        it comfortable and easy for different people to use matters too.
+    </p>
+
+    <h3>Conclusion</h3>
+
+    <p>
+        Overall, image hover effects are a simple way to make a website
+        more interesting without needing a lot of complicated code.
+        I also got to use what I learned in my own photo gallery and throught my website instead of just
+        reading about it. I like that a small change in CSS can make a
+        difference in how someone interacts with a website. User definitely notice the difference in how simple
+        effects such as these improve the experience.I would
+        definitely like to experiment with more hover effects in the
+        future and see what else I can create.
+    </p>
+
+    <h3>Research Sources</h3>
+
+    <ul>
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transitions/Using"
+               target="_blank" rel="noopener">
+                MDN Web Docs - Using CSS Transitions
+            </a>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform"
+               target="_blank" rel="noopener">
+                MDN Web Docs - Transform Property
+            </a>
+        </li>
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Filter_effects/Using"
+               target="_blank" rel="noopener">
+                MDN Web Docs - Using Filter Effects
+            </a>
+        </li>
+    </ul>
+</div>
 
         </article>
 

@@ -42,6 +42,12 @@ Google Fonts: Used for website typography https://fonts.google.com
 
 YouTube: Used as a source for embedded video content. https://www.youtube.com
 
+MDN Web Docs: Used to learn how CSS transitions work. https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transitions/Using
+
+MDN Web Docs: Used to understand how it creates image zoom effects. https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform
+
+MDN Web Docs: Used to learn about CSS filter effects. https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Filter_effects/Using
+
  ## License
 
 © 2026 Fatimah Salih. All rights reserved.
